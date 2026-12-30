@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #F7FBFD;
+  color: #1B2A38;
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-2xl shadow-card p-5 md:p-6;
+  }
+  .btn-primary {
+    @apply bg-wellness-blue-600 hover:bg-wellness-blue-700 text-white font-semibold
+           py-2.5 px-6 rounded-xl transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply bg-white border border-wellness-blue-200 text-wellness-blue-600 font-semibold
+           py-2.5 px-6 rounded-xl hover:bg-wellness-blue-50 transition-colors;
+  }
+  .input-field {
+    @apply w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm
+           focus:outline-none focus:ring-2 focus:ring-wellness-blue-400 focus:border-transparent;
+  }
+  .error-text {
+    @apply text-red-500 text-xs mt-1;
+  }
+  .badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold;
+  }
+}
